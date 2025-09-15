@@ -1,0 +1,25 @@
+/* Hero */
+.main-section {
+  background-image: url('../img/img-main.jpeg');
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+}
+
+/* Cards */
+.card { 
+  height: auto;               /* antes: 100px */
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card img{
+  height: 220px;              /* antes: 250px (opcional) */
+  width: 100%;
+  object-fit: cover;
+}
